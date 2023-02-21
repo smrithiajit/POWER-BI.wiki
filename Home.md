@@ -3,6 +3,15 @@ Power BI is a powerful visualization tool that helps us produce interactive data
 
 
 ## [Power Bi for Data Analysis](https://github.com/smrithiajit/POWER-BI/blob/main/crashdata.pdf)
+This is a very simple visualization analyzing 3 years of accident data. The following inferences were made:
+* Hot spot states with highest crashes were identified to be :California, Texas, Florida, Georgia, Illinois
+* These hot spot states accounted for 63% of the total crashes
+* We can see a steady growth in the number of crashes in these states from 13k to 29 K from 2018 to 2020 which is 123% increase in a span of 3 years
+# Looking at one of the hotspots: Texas
+* Analytics of people affected or injured and number of people fatally injured reveals that nearly 45 to 50% of the people involved in the crashes are fatally injured
+* Hotspot cities within Texas: Houston, Dallas, San Antonio, Fort Worth and Austin
+* When examining the trend by route and city, we see that Municipality roads have the highest proportion of fatalities followed by Interstate. The trend is the same across the 3 years.
+
 <p align="center">
   <img width="800" height="500" src="https://github.com/smrithiajit/POWER-BI/blob/main/crashdata1024_1.jpg">
 </p>
@@ -15,5 +24,8 @@ This was a class related project where Power BI as used to perform data analytic
 ●	Identify the most important temporal and spatial features that play a critical role in crashes
 ●	Give insights about if the Vehicle Make or Model Year show fatalities
 
+The link to report is found here: 
+
 **Other group project members I would like to acknowledge: Jinfeng Chen, Kavita Jain, Abhishek Gurram, Mriga Kher
 
+Source: National Highway Traffic Safety Administration (NHTSA) https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars
