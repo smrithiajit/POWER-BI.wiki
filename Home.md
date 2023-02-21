@@ -2,12 +2,11 @@
 Power BI is a powerful visualization tool that helps us produce interactive data visualizations. The tool allows us to clean, prepare and visualize the data. Additionally, it is possible to connect power BI to databases like oracle, MS SQL etc using data connectors that makes it easy to write a SQL query to extract a specific subset of data. Python and R code can also be used within the Query editor to do additional processing or manipulation to the data.
 
 
-## [Power Bi for Data Analysis](https://github.com/smrithiajit/POWER-BI/blob/main/crashdata.pdf)
-This is a very simple visualization analyzing 3 years of accident data. The following inferences were made:
+This is a very simple visualization analyzing 3 years of accident data. The following inferences were made (https://github.com/smrithiajit/POWER-BI/blob/main/crashdata.pdf):
 * Hot spot states with highest crashes were identified to be :California, Texas, Florida, Georgia, Illinois
 * These hot spot states accounted for 63% of the total crashes
 * We can see a steady growth in the number of crashes in these states from 13k to 29 K from 2018 to 2020 which is 123% increase in a span of 3 years
-# Looking at one of the hotspots: Texas
+### Looking at one of the hotspots: Texas
 * Analytics of people affected or injured and number of people fatally injured reveals that nearly 45 to 50% of the people involved in the crashes are fatally injured
 * Hotspot cities within Texas: Houston, Dallas, San Antonio, Fort Worth and Austin
 * When examining the trend by route and city, we see that Municipality roads have the highest proportion of fatalities followed by Interstate. The trend is the same across the 3 years.
