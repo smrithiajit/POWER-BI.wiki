@@ -40,8 +40,9 @@ The link to report is found here:
 (https://github.com/smrithiajit/POWER-BI/blob/main/Recommendation System for Flexible Auto Insurance.pdf)
 
 We developed a pipeline on Azure to extract, process, store and visualize the data
-
-[bigdata_pipeline.gif](https://github.com/smrithiajit/POWER-BI/blob/main/bigdata_pipeline.gif) 
+<p align="center">
+  <img width="800" height="500" src="https://github.com/smrithiajit/POWER-BI/blob/main/bigdata_pipeline.gif">
+</p>
 
 ### Other group project members I would like to acknowledge: Jinfeng Chen, Kavita Jain, Abhishek Gurram, Mriga Kher
 
