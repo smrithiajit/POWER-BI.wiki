@@ -14,6 +14,7 @@ This is a very simple visualization analyzing 3 years of accident data. The foll
 * Analytics of people affected or injured and number of people fatally injured reveals that nearly 45 to 50% of the people involved in the crashes are fatally injured
 * Hotspot cities within Texas: Houston, Dallas, San Antonio, Fort Worth and Austin
 * When examining the trend by route and city, we see that Municipality roads have the highest proportion of fatalities followed by Interstate. The trend is the same across the 3 years.
+* When examining monthly trends we see that the highest number of fatalities were in the months of October and November but they are not disproportionately higher than other months. If we look at the seasonal trend we see that pattern clearly. The number of crashes are staying steady irrespective of the season, quite counter-intuitive to what we would expect. 
 <p align="center">
   <img width="800" height="500" src="https://github.com/smrithiajit/POWER-BI/blob/main/crashdata1024_2.jpg">
 </p>
