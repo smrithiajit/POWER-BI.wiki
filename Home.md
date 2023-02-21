@@ -33,7 +33,9 @@ This was a class related project where Power BI as used to perform data analytic
 ●	Analyze hotspot areas for the crashes 
 ●	Identify the most important temporal and spatial features that play a critical role in crashes
 ●	Give insights about if the Vehicle Make or Model Year show fatalities
-
+<p align="center">
+  <img width="800" height="500" src="https://github.com/smrithiajit/POWER-BI/blob/main/crashdata1024_4.jpg">
+</p>
 The link to report is found here: 
 
 **Other group project members I would like to acknowledge: Jinfeng Chen, Kavita Jain, Abhishek Gurram, Mriga Kher
