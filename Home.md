@@ -37,7 +37,7 @@ This was a class related project where Power BI as used to perform data analytic
   <img width="800" height="500" src="https://github.com/smrithiajit/POWER-BI/blob/main/heatmap1.gif">
 </p>
 The link to report is found here: 
-
+(https://github.com/smrithiajit/POWER-BI/blob/main/Recommendation System for Flexible Auto Insurance)
 **Other group project members I would like to acknowledge: Jinfeng Chen, Kavita Jain, Abhishek Gurram, Mriga Kher
 
 Source: National Highway Traffic Safety Administration (NHTSA) https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars
