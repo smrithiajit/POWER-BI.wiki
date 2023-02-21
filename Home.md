@@ -44,6 +44,7 @@ We developed a pipeline on Azure to extract, process, store and visualize the da
   <img width="800" height="500" src="https://github.com/smrithiajit/POWER-BI/blob/main/bigdata_pipeline.gif">
 </p>
 
-### Other group project members I would like to acknowledge: Jinfeng Chen, Kavita Jain, Abhishek Gurram, Mriga Kher
+
 
 Source: National Highway Traffic Safety Administration (NHTSA) https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars
+*Other group project members I would like to acknowledge for contribution and advice in the project: Jinfeng Chen, Kavita Jain, Abhishek Gurram, Mriga Kher from my MIS 515 class and Prof Antonio Lora
